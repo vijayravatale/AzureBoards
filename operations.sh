@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 # 1. Configure the target project.
-ORG="${ORG:-https://dev.azure.com/cloudnautic}"
-PROJECT="${PROJECT:-project}"
+ORG="${ORG:-https://dev.azure.com/vijayravatale}"
+PROJECT="${PROJECT:-AzureDevOps}"
 base=(--org "$ORG" --project "$PROJECT" --detect false)
 item=(--org "$ORG" --detect false)
 action="${1:-help}"
