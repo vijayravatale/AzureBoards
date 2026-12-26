@@ -2,8 +2,8 @@
 set -euo pipefail
 
 # 1. Configure the target organization and project.
-ORG="${ORG:-https://dev.azure.com/cloudnautic}"
-PROJECT="${PROJECT:-project}"
+ORG="${ORG:-https://dev.azure.com/vijayravatale}"
+PROJECT="${PROJECT:-AzureDevOps}"
 base=(--org "$ORG" --project "$PROJECT" --detect false)
 dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 
